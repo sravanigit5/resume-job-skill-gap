@@ -3,7 +3,7 @@ import React from "react";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import Features from "../components/Features";
-//import HowItWorks from "../components/HowItWorks";
+import HowItWorks from "../components/HowItWorks";
 //import ResumeBuilder from "../components/ResumeBuilder";
 //import Footer from "../components/Footer";
 
@@ -13,8 +13,8 @@ function Home() {
       <Navbar />
       <Hero />
     <Features />
-      {/* <HowItWorks />
-      <ResumeBuilder />
+       <HowItWorks />
+      {/*  <ResumeBuilder />
       <Footer /> */}
     </>
   );
